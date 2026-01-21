@@ -19,28 +19,27 @@ class BandResultController extends Controller
             $total = 0.0;
 
             foreach ($criteria as $criterion) {
-                $score = (float) BandScore::where('band_id', $band->id)->sum($criterion);
-                $bandArray[$criterion] = round($score, 2);
-                $total += $score;
+                $sumScore = BandScore::where('band_id', $band->id)->sum($criterion);
+                $bandArray[$criterion] = round($sumScore, 2);
+                $total += $sumScore;
             }
 
-            $bandArray['total'] = round($total, 2); // total with 2 decimals
+            $bandArray['total'] = round($total, 2);
+            $bandArray['average'] = round($total / 3, 2);
             return $bandArray;
         });
 
+
         $sortedBands = $bands->sortByDesc('total')->values();
 
-        // Assign ranks properly
         $rankedBands = [];
         $rank = 1;
         $previousTotal = null;
 
         foreach ($sortedBands as $index => $band) {
             if ($previousTotal !== null && $band['total'] === $previousTotal) {
-                // same rank
-                $band['rank'] = $rank;
+                $band['rank'] = $rank; // same rank
             } else {
-                // new rank
                 $rank = $index + 1;
                 $band['rank'] = $rank;
             }

@@ -10,11 +10,24 @@ class CandidateSeeder extends Seeder
 {
     public function run(): void
     {
-        for ($i = 1; $i <= 10; $i++) {
+        $bands = [
+            '5TH ID BAND',
+            'MIGHTY BAND',
+            'BANDILA',
+            'MYXTURE',
+            'REVERIE',
+            'AGIMAT',
+            'HADAK',
+            'PUNLA',
+            'ULTRAVIOLET',
+            'KALAKIP',
+        ];
+
+        foreach ($bands as $index => $bandName) {
             Band::create([
-                'band_name'   => 'Band ' . $i,
-                'profile_img' => 'bands/' . $i . '.jpg',
-                'slug'        => Str::slug('Band ' . $i),
+                'band_name'   => $bandName,
+                'profile_img' => 'bands/' . ($index + 1) . '.jpg',
+                'slug'        => Str::slug($bandName),
             ]);
         }
     }

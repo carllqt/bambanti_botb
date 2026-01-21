@@ -44,16 +44,116 @@ export default function SidebarMain({ children }) {
                   },
               ]
             : [
-                  { label: "Band 1", icon: <Guitar />, route: "band_1" },
-                  { label: "Band 2", icon: <Guitar />, route: "band_2" },
-                  { label: "Band 3", icon: <Guitar />, route: "band_3" },
-                  { label: "Band 4", icon: <Guitar />, route: "band_4" },
-                  { label: "Band 5", icon: <Guitar />, route: "band_5" },
-                  { label: "Band 6", icon: <Guitar />, route: "band_6" },
-                  { label: "Band 7", icon: <Guitar />, route: "band_7" },
-                  { label: "Band 8", icon: <Guitar />, route: "band_8" },
-                  { label: "Band 9", icon: <Guitar />, route: "band_9" },
-                  { label: "Band 10", icon: <Guitar />, route: "band_10" },
+                  {
+                      label: "5TH ID BAND",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="5TH ID BAND"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_1",
+                  },
+                  {
+                      label: "MIGHTY BAND",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="MIGHTY BAND"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_2",
+                  },
+                  {
+                      label: "BANDILA",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="BANDILA"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_3",
+                  },
+                  {
+                      label: "MYXTURE",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="MYXTURE"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_4",
+                  },
+                  {
+                      label: "REVERIE",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="REVERIE"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_5",
+                  },
+                  {
+                      label: "AGIMAT",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="AGIMAT"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_6",
+                  },
+                  {
+                      label: "HADAK",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="HADAK"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_7",
+                  },
+                  {
+                      label: "PUNLA",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="PUNLA"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_8",
+                  },
+                  {
+                      label: "ULTRAVIOLET",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="ULTRAVIOLET"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_9",
+                  },
+                  {
+                      label: "KALAKIP",
+                      icon: (
+                          <img
+                              src="/logo.png"
+                              alt="KALAKIP"
+                              className="w-6 h-6"
+                          />
+                      ),
+                      route: "band_10",
+                  },
               ];
 
     return (

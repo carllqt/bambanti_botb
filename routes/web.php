@@ -24,16 +24,45 @@ Route::get('/dashboard', function () {
 
 
 Route::middleware(['auth'])->group(function () {
-    Route::get('/bands/band-1', [BandController::class, 'band'])->name('band_1')->defaults('bandSlug', 'band-1');
-    Route::get('/bands/band-2', [BandController::class, 'band'])->name('band_2')->defaults('bandSlug', 'band-2');
-    Route::get('/bands/band-3', [BandController::class, 'band'])->name('band_3')->defaults('bandSlug', 'band-3');
-    Route::get('/bands/band-4', [BandController::class, 'band'])->name('band_4')->defaults('bandSlug', 'band-4');
-    Route::get('/bands/band-5', [BandController::class, 'band'])->name('band_5')->defaults('bandSlug', 'band-5');
-    Route::get('/bands/band-6', [BandController::class, 'band'])->name('band_6')->defaults('bandSlug', 'band-6');
-    Route::get('/bands/band-7', [BandController::class, 'band'])->name('band_7')->defaults('bandSlug', 'band-7');
-    Route::get('/bands/band-8', [BandController::class, 'band'])->name('band_8')->defaults('bandSlug', 'band-8');
-    Route::get('/bands/band-9', [BandController::class, 'band'])->name('band_9')->defaults('bandSlug', 'band-9');
-    Route::get('/bands/band-10', [BandController::class, 'band'])->name('band_10')->defaults('bandSlug', 'band-10');
+    Route::get('/bands/5th-id-band', [BandController::class, 'band'])
+        ->name('band_1')
+        ->defaults('bandSlug', '5th-id-band');
+
+    Route::get('/bands/mighty-band', [BandController::class, 'band'])
+        ->name('band_2')
+        ->defaults('bandSlug', 'mighty-band');
+
+    Route::get('/bands/bandila', [BandController::class, 'band'])
+        ->name('band_3')
+        ->defaults('bandSlug', 'bandila');
+
+    Route::get('/bands/myxture', [BandController::class, 'band'])
+        ->name('band_4')
+        ->defaults('bandSlug', 'myxture');
+
+    Route::get('/bands/reverie', [BandController::class, 'band'])
+        ->name('band_5')
+        ->defaults('bandSlug', 'reverie');
+
+    Route::get('/bands/agimat', [BandController::class, 'band'])
+        ->name('band_6')
+        ->defaults('bandSlug', 'agimat');
+
+    Route::get('/bands/hadak', [BandController::class, 'band'])
+        ->name('band_7')
+        ->defaults('bandSlug', 'hadak');
+
+    Route::get('/bands/punla', [BandController::class, 'band'])
+        ->name('band_8')
+        ->defaults('bandSlug', 'punla');
+
+    Route::get('/bands/ultraviolet', [BandController::class, 'band'])
+        ->name('band_9')
+        ->defaults('bandSlug', 'ultraviolet');
+
+    Route::get('/bands/kalakip', [BandController::class, 'band'])
+        ->name('band_10')
+        ->defaults('bandSlug', 'kalakip');
 });
 
 Route::middleware(['auth'])->group(

@@ -61,7 +61,7 @@ const ScoreAlertDialog = ({
                             className="flex justify-between items-center bg-neutral-800 px-4 py-2 rounded-lg"
                         >
                             <span className="font-medium">{row.label}</span>
-                            <span className="font-bold text-blue-400">
+                            <span className="font-bold text-blue-100">
                                 {row.value}
                             </span>
                         </div>
@@ -79,7 +79,7 @@ const ScoreAlertDialog = ({
                         <button
                             onClick={handleSubmit}
                             disabled={!allScoresFilled}
-                            className="px-4 py-2 rounded-lg bg-blue-800 hover:bg-blue-900 disabled:opacity-50"
+                            className="px-4 py-2 rounded-lg bg-blue-900 hover:bg-blue-800 disabled:opacity-50"
                         >
                             Confirm & Submit
                         </button>

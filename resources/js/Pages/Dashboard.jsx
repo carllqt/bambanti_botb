@@ -6,7 +6,6 @@ import { cn } from "@/lib/utils";
 export default function Dashboard({ auth }) {
     const user = auth?.user;
 
-    // Log the user name and role once when the component mounts
     useEffect(() => {
         if (user) {
             console.log("User iD:", user.id);
@@ -19,13 +18,12 @@ export default function Dashboard({ auth }) {
     return (
         <PageLayout user={auth?.user}>
             <div className="relative flex-1 w-full h-full rounded-xl overflow-hidden">
-                {/* 🌌 Starry background */}
                 <StarsBackground
                     starColor="#ffffff"
                     className={cn(
                         "absolute inset-0 w-full h-full",
                         "dark:bg-[radial-gradient(ellipse_at_bottom,_#0a192f_0%,_#000000_60%,_#000000_100%)]",
-                        "bg-black"
+                        "bg-black",
                     )}
                 />
 

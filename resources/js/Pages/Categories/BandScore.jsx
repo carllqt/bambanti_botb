@@ -55,20 +55,29 @@ const BandScore = ({ band }) => {
 
     return (
         <PageLayout>
-            <div className="flex flex-col items-center gap-6 mt-10">
-                <div className="relative w-32 h-32 rounded-full flex items-center justify-center">
-                    {/* Soft fading glow layer */}
-                    <div className="absolute inset-0 rounded-full bg-yellow-400/40 blur-md"></div>
-
-                    {/* Image with layered glow */}
-                    <div
-                        className="relative w-32 h-32 rounded-full overflow-hidden
-        [filter:drop-shadow(0_0_6px_rgba(250,204,21,0.6))_drop-shadow(0_0_12px_rgba(250,204,21,0.4))_drop-shadow(0_0_20px_rgba(250,204,21,0.2))]"
-                    >
+            <div className="flex flex-col items-center gap-4 mt-10">
+                <div className="flex items-center gap-8">
+                    <div className="relative w-42 h-16  flex items-center justify-center overflow-hidden">
                         <img
-                            src="/bambanti.jpg"
+                            src="/logo.png"
+                            alt="Festival Logo"
+                            className="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <div className="relative w-32 h-32 rounded-full flex items-center justify-center overflow-hidden">
+                        <img
+                            src="/bambanti.png"
                             alt="Bambanti Festival Logo"
                             className="w-full h-full object-cover rounded-full"
+                        />
+                    </div>
+
+                    <div className="w-42 h-16 flex-shrink-0 relative overflow-hidden">
+                        <img
+                            src="/botb.png"
+                            alt="Battle of the Bands Logo"
+                            className="w-full h-full object-cover"
                         />
                     </div>
                 </div>

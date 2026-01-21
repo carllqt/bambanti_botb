@@ -31,6 +31,25 @@ const CategoryResultTable = ({
             </div>
 
             <div ref={tableRef}>
+                <div className="flex justify-center items-center gap-8 mb-4">
+                    {/* Screen & Print Logos */}
+                    <div className="w-12 h-12 rounded-full overflow-hidden">
+                        <img
+                            src="/bambanti.png"
+                            alt="Bambanti Festival Logo"
+                            className="w-full h-full object-cover rounded-full"
+                        />
+                    </div>
+
+                    <div className="w-24 h-12 overflow-hidden">
+                        <img
+                            src="/botb.png"
+                            alt="Battle of the Bands Logo"
+                            className="w-full h-full object-cover"
+                        />
+                    </div>
+                </div>
+
                 <Table className="bg-neutral-900 text-white border border-gray-700">
                     <TableCaption className="text-white">
                         {criterionLabel}
@@ -66,9 +85,7 @@ const CategoryResultTable = ({
                                 <TableRow
                                     key={band.band_id || index}
                                     className={
-                                        band.rank && band.rank <= 3
-                                            ? "bg-yellow-600 text-black font-bold hover:bg-yellow-500"
-                                            : ""
+                                        "bg-yellow-600 text-black font-bold hover:bg-yellow-500"
                                     }
                                 >
                                     <TableCell>{band.band_name}</TableCell>
